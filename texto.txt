@@ -1,4 +1,4 @@
-npm install -g expo-cli
+npm install -g expo-cli // npx create-expo-app@latest
 
 npx create-expo-app to-do-list-pomodoro --template
 
@@ -14,3 +14,4 @@ npm install @expo/vector-icons@^14.1.0 @react-native-async-storage/async-storage
 
 
 npm i -D @babel/core@^7.25.2 @types/react@~19.0.10 eslint@^9.25.0 eslint-config-expo@~9.2.0 typescript@~5.8.3
+
